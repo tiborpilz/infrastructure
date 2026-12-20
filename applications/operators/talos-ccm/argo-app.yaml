@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: ghcr.io/siderolabs/charts
     chart: talos-cloud-controller-manager
-    targetRevision: 0.5.8
+    targetRevision: 0.5.9
     helm:
       releaseName: talos-cloud-controller-manager
       valuesObject:
